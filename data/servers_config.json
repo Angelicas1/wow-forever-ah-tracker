@@ -1,0 +1,58 @@
+[
+  {
+    "key": "US_NORMAL_ALLIANCE",
+    "region": "us",
+    "ruleset_id": 2,
+    "house_id": 111,
+    "label": "US Normal Alliance"
+  },
+  {
+    "key": "US_NORMAL_HORDE",
+    "region": "us",
+    "ruleset_id": 2,
+    "house_id": 114,
+    "label": "US Normal Horde"
+  },
+  {
+    "key": "US_PVP_ALLIANCE",
+    "region": "us",
+    "ruleset_id": 1,
+    "house_id": 110,
+    "label": "US PvP Alliance"
+  },
+  {
+    "key": "US_PVP_HORDE",
+    "region": "us",
+    "ruleset_id": 1,
+    "house_id": 113,
+    "label": "US PvP Horde"
+  },
+  {
+    "key": "EU_PVP_ALLIANCE",
+    "region": "eu",
+    "ruleset_id": 1,
+    "house_id": 111,
+    "label": "EU PvP Alliance"
+  },
+  {
+    "key": "EU_PVP_HORDE",
+    "region": "eu",
+    "ruleset_id": 1,
+    "house_id": 113,
+    "label": "EU PvP Horde"
+  },
+  {
+    "key": "EU_NORMAL_ALLIANCE",
+    "region": "eu",
+    "ruleset_id": 2,
+    "house_id": 111,
+    "label": "EU Normal Alliance"
+  },
+  {
+    "key": "EU_NORMAL_HORDE",
+    "region": "eu",
+    "ruleset_id": 2,
+    "house_id": 113,
+    "label": "EU Normal Horde"
+  }
+]
